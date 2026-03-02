@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/demo.dir/main.c.o -o demo  lvgl/lib/liblvgl.a -lpthread lvgl/lib/liblvgl_thorvg.a lvgl/lib/liblvgl_demos.a lvgl/lib/liblvgl.a lvgl/lib/liblvgl_thorvg.a lvgl/lib/liblvgl_demos.a 

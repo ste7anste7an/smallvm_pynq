@@ -1,0 +1,16 @@
+/home/xilinx/projects/fb/build/CMakeFiles/demo.dir
+/home/xilinx/projects/fb/build/CMakeFiles/edit_cache.dir
+/home/xilinx/projects/fb/build/CMakeFiles/rebuild_cache.dir
+/home/xilinx/projects/fb/build/CMakeFiles/list_install_components.dir
+/home/xilinx/projects/fb/build/CMakeFiles/install.dir
+/home/xilinx/projects/fb/build/CMakeFiles/install/local.dir
+/home/xilinx/projects/fb/build/CMakeFiles/install/strip.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/lvgl.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/lvgl_thorvg.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/lvgl_demos.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/edit_cache.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/rebuild_cache.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/list_install_components.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/install.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/install/local.dir
+/home/xilinx/projects/fb/build/lvgl/CMakeFiles/install/strip.dir
