@@ -1,0 +1,10 @@
+module 'GPIO pynq' 'cat;Pins'
+author Ste7an
+version 1 10 
+description ''
+
+  spec ' ' '[io:gpioInit]' 'gpio init'
+  spec ' ' '[io:ledSet]' 'set led _ to _' 'num bool' 0 true
+  spec ' ' '[io:rgbSet]' 'set rgb _ b _ g _ r _' 'num num num num' 0 0 0 0
+  spec 'r' '[io:switchGet]' 'get switch nr _' 'num' 0
+  spec 'r' '[io:buttonGet]' 'get button nr _' 'num' 0

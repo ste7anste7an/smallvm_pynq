@@ -1,0 +1,37 @@
+module 'lvgl pynq' Output
+author Ste7an
+version 1 0 
+description ''
+variables name 
+
+  spec ' ' 'lvgl init' 'lvgl init'
+  spec ' ' 'button' 'button _ scale _ text _ parent _' 'auto auto str str' '' 1 'text' 'lv_scr_act'
+  spec ' ' 'lvgl on' 'lvgl on'
+  spec 'r' 'get value' 'get value _' 'auto' '10'
+  spec ' ' 'set position' 'set position _ x _ y _' 'str auto auto' '' '10' '10'
+  spec 'r' 'get all objects' 'get all objects'
+
+to button name scale text parent {
+  callCustomCommand '[lvgl:LVGLaddbtn]' ('[data:makeList]' name)
+}
+
+to 'get all objects' {
+  return (callCustomReporter '[lvgl:LVGLgetallobjs]' ('[data:makeList]' name))
+}
+
+to 'get value' name {
+  return (callCustomReporter '[lvgl:LVGLgetval]' ('[data:makeList]' name))
+}
+
+to 'lvgl init' {
+  callCustomCommand '[lvgl:LVGLinit]'
+}
+
+to 'lvgl on' {
+  callCustomCommand '[lvgl:LVGLon]' ('[data:makeList]' (booleanConstant true))
+}
+
+to 'set position' name x y {
+  callCustomCommand '[lvgl:LVGLsetpos]' ('[data:makeList]' name x y)
+}
+

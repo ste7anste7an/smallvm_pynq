@@ -1,0 +1,17 @@
+module main
+author unknown
+version 1 0 
+description ''
+
+script 89 276 {
+callCustomCommand '[lvgl:LVGLinit]'
+}
+
+script 77 331 {
+callCustomCommand '[lvgl:LVGLon]' ('[data:makeList]' (booleanConstant true))
+}
+
+script 50 425 {
+callCustomCommand '[lvgl:LVGLaddbtn]' ('[data:makeList]' 'Stefan')
+}
+

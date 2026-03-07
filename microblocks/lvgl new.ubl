@@ -1,0 +1,11 @@
+module 'lvgl pynq new' 'cat;Output'
+author Ste7an
+version 1 0 
+description ''
+
+  spec ' ' '[lvgl:LVGLinit]' 'lvgl init'
+  spec ' ' '[lvgl:LVGLaddbtn]' 'button _ scale _ text _ parent _' 'auto auto str str' '' 1 'text' 'lv_scr_act'
+  spec ' ' '[lvgl:LVGLon]' 'lvgl on' 'bool' true
+  spec 'r' '[lvgl:LVGLgetval]' 'get value _' 'auto' '10'
+  spec ' ' '[lvgl:LVGLsetpos]' 'set position _ x _ y _' 'str auto auto' '' '10' '10'
+
